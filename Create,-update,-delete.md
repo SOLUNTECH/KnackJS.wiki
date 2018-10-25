@@ -2,13 +2,8 @@ The Soluntech KnackJS lib have methods that allows you in a more simplify way to
 
 Lib create will allows you to create a record in the object you set above in the method (lib.set). Following an example:
 
-`lib.create(lib.OBJECTS_ID.QuestionnaireAnswers, JSON.stringify({
-                                            field_36: question.id,
-                                            field_37: store.id,
-                                            field_56: questionnaire.id,
-                                            field_155: storeTemplateControl[0].id,
-                                            field_38: lib.getFieldValue(question, 'field_1'),
-                                            field_39: lib.getFieldValue(question, 'field_8'),
-                                            field_159: countryId,
-                                            field_178: geoId
+`lib.create(lib.OBJECTS_ID.nameOfYourObject, JSON.stringify({
+                                            field_36: XXX,
+                                            field_37: id,
+                                            field_56: date
                                         }))` 
