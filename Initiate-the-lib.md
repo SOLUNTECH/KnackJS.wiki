@@ -1,4 +1,4 @@
-To start using the lib, you have to initiate it in the code. All your code then will go there.
+To start using the lib, you have to initiate it in the code. All your js code will be written there.
 
 
     KnackInitAsync = function ($, callback) {
