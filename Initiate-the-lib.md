@@ -6,7 +6,7 @@ To start using the lib, you have to initiate it in the code. All your js code wi
     window.$ = $;
     window.LazyLoad = LazyLoad;
 
-    LazyLoad.js(['https://s3.amazonaws.com/soluntech-www/KnackJS/soluntech-knack-lib-min.js'], function () {
+    LazyLoad.js(['https://s3.amazonaws.com/soluntech-www/KnackJS/free-lib-soluntech.js'], function () {
 
         var lib = new Soluntech({
             applicationID: 'ID IN KNACK',
