@@ -22,8 +22,7 @@ To start using the lib, you have to initiate it in the code. All your code then 
         });
 
         callback();
-    });
-};
+    });};
 
 1. You have to find and set your appID and restAPIkey in Knack
 2. You have a function called lib set which will allows you to set the object of knack and then later update, create, delete the records there.
