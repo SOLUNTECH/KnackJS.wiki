@@ -2,7 +2,7 @@ To start using the lib, you have to initiate it in the code. All your code then 
 
 KnackInitAsync = function ($, callback) {
 
-    window.$ = $;
+    KnackInitAsync = function ($, callback) {window.$ = $;
     window.LazyLoad = LazyLoad;
 
     LazyLoad.js(['https://s3.amazonaws.com/soluntech-www/KnackJS/soluntech-knack-lib-min.js'], function () {
